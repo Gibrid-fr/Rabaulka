@@ -3,7 +3,7 @@ using UnityEngine.InputSystem;
 
 public class ship : MonoBehaviour
 {
-    [SerializeField] private float sp; //
+    [SerializeField] private float sp;
     public float a = 5f;
     public float ar = 2f;
     [SerializeField] private float sr;
